@@ -83,6 +83,24 @@ const Projects = () => {
       url: "https://velnourishpharma.com/",
       category: "Learning",
     },
+    {
+      image: "/blogging.png",
+      title: "Bloging Website",
+      desc: "Built entirely through advanced AI-assisted engineering and pair programming to explore next-gen developer productivity. Orchestrated full-stack architecture, relational database modeling (PostgreSQL + Prisma 7), JWT authentication, and responsive client-side routing in record turnaround. Highlights modern prompt engineering, automated debugging, and rapid full-stack delivery.",
+      stack: [
+        "AI-Assisted",
+        "React",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Prisma",
+        "Vite",
+        "Render",
+        "Netlify",
+      ],
+      url: "https://bloghubbyritik.netlify.app/",
+      category: "Learning",
+    },
   ]);
   return (
     <div
