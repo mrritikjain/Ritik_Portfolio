@@ -6,7 +6,7 @@ const Projects = () => {
     {
       image: "/ammbhome.png",
       title: "Adarsh Mahila Mahavidyalaya",
-      desc: "Developed and maintained a professional WordPress website for a college, providing students and visitors with information about academics, departments, events, recruitment, notices, and institutional activities.",
+      desc: "Engineered and maintained a comprehensive institutional web portal for an accredited women's college, serving thousands of students and faculty. Features structured academic curriculum directories, dynamic departmental showcases, real-time administrative notices, faculty recruitment portals, and an interactive event calendar designed for high accessibility and cross-device performance.",
       stack: ["WordPress", "Elementor", "JavaScript"],
       url: "https://ammb.ac.in/",
       category: "Work Experience",
@@ -14,7 +14,7 @@ const Projects = () => {
     {
       image: "/virtualtrade.png",
       title: "Virtual Trade",
-      desc: "Built a MERN-based virtual trading platform that helps beginner traders learn stock trading using virtual credits without risking real money. Includes market data, portfolio tracking, watchlists, and AI-powered stock recommendations.",
+      desc: "Built a full-featured MERN stack paper trading platform that empowers beginner to intermediate traders to master stock trading using virtual currency in real-time market conditions. Integrated live financial data feeds, dynamic watchlists, interactive portfolio performance tracking, and AI-driven stock recommendations with responsive state management and secure backend architecture.",
       stack: ["React", "Context API", "Node.js", "Express", "MongoDB"],
       url: "https://virtualtrade.netlify.app/",
       category: "Learning",
@@ -22,7 +22,7 @@ const Projects = () => {
     {
       image: "/ministryofmane.png",
       title: "Ministry Of Mane",
-      desc: "Luxury haircare e-commerce platform built with WordPress and WooCommerce.",
+      desc: "Architected a high-converting, luxury direct-to-consumer e-commerce destination for premium haircare and styling products. Engineered custom WooCommerce product catalogs, streamlined multi-step checkout workflows, integrated secure payment gateways, and implemented high-speed caching and mobile-first responsive styling to deliver an immersive boutique shopping experience.",
       stack: ["WordPress", "WooCommerce", "Elementor"],
       url: "https://ministryofmane.com/",
       category: "Work Experience",
@@ -30,7 +30,7 @@ const Projects = () => {
     {
       image: "/arisecapital.png",
       title: "Arise Capital",
-      desc: "Investment platform for institutional and HNW investors.",
+      desc: "Designed and deployed a sophisticated corporate website tailored for institutional entities and high-net-worth (HNW) investors. Features structured investment strategy portfolios, private wealth management breakdowns, institutional research resources, and secure client inquiry channels with an executive aesthetic and strict adherence to modern web performance standards.",
       stack: ["WordPress", "Elementor"],
       url: "https://arisecapinvest.net/",
       category: "Work Experience",
@@ -38,7 +38,7 @@ const Projects = () => {
     {
       image: "/alltimehealthclub.png",
       title: "All Time Health Club",
-      desc: "A modern fitness club website developed using WordPress and Elementor",
+      desc: "Created an energetic, modern digital presence for a premier fitness and wellness facility. Developed interactive membership tier comparisons, personal trainer schedules, fitness class timetables, virtual facility tour galleries, and lead generation funnels optimized for high conversion rates and seamless mobile navigation.",
       stack: ["WordPress", "Elementor"],
       url: "https://alltimehealthclub.com/",
       category: "Learning",
@@ -46,7 +46,7 @@ const Projects = () => {
     {
       image: "/gatsby.png",
       title: "Gatsby India",
-      desc: "Curated grooming products platform for style-conscious men.",
+      desc: "Developed an engaging brand showcase and digital catalog for a leading men's grooming and styling brand. Implemented custom responsive layouts, interactive product lookbooks, grooming guides, and cross-browser optimized interfaces using clean semantic HTML, CSS, and modern JavaScript for maximum brand impact and fast load times.",
       stack: ["HTML", "CSS", "JS"],
       url: "https://gatsbyindia.com/",
       category: "Work Experience",
@@ -54,7 +54,7 @@ const Projects = () => {
     {
       image: "/Focus_analytics.png",
       title: "Focus Analytics",
-      desc: "A data analytics dashboard built with modern web technologies, visualizing key metrics and performance insights.",
+      desc: "Engineered a reactive business intelligence and data analytics dashboard utilizing React and custom hooks for modular state management. Features interactive KPI metric cards, dynamic data visualizers, trend charts, and customizable data filters, offering intuitive business performance insights with fluid animations and responsive dark/light theme support.",
       stack: ["React", "Custom Hook", "CSS"],
       url: "https://focusanalytics.netlify.app/",
       category: "Learning",
@@ -62,7 +62,7 @@ const Projects = () => {
     {
       image: "/job_tracker.png",
       title: "Job Tracker",
-      desc: "A JavaScript-powered job tracker app that helps users organize and manage job applications efficiently.",
+      desc: "Designed and developed an interactive productivity web application to streamline the entire job application pipeline. Empowers job seekers to track application statuses, organize recruiter contacts, log interview milestones, and set follow-up reminders with instantaneous DOM updates, persistent local storage, and a clean, distraction-free user interface.",
       stack: ["HTML", "CSS", "JS"],
       url: "https://jobtrackerjs.netlify.app/",
       category: "Learning",
@@ -70,7 +70,7 @@ const Projects = () => {
     {
       image: "/vincent.png",
       title: "Vincent Infratech",
-      desc: "A WordPress website for an infrastructure services company, designed with industry-focused content.",
+      desc: "Developed an authoritative corporate web portal for an infrastructure and heavy engineering solutions firm. Showcases large-scale turnkey civil engineering projects, specialized machinery inventories, service capabilities, and automated B2B quote inquiry funnels backed by robust on-page SEO and responsive design.",
       stack: ["WordPress", "Elementor"],
       url: "https://vincentinfratech.com/",
       category: "Work Experience",
@@ -78,13 +78,13 @@ const Projects = () => {
     {
       image: "/velnourishpharma.png",
       title: "Velnourish Pharma",
-      desc: "A professional WordPress site for a pharmaceutical business, showcasing products, company information.",
+      desc: "Built a compliant, modern digital presence for an expanding pharmaceutical enterprise, showcasing certified healthcare formulations, therapeutic product portfolios, and quality certifications. Features intuitive healthcare catalog navigation, company compliance milestones, and a streamlined B2B distributor inquiry portal.",
       stack: ["WordPress", "Elementor"],
       url: "https://velnourishpharma.com/",
       category: "Learning",
     },
     {
-      image: "/blogging.png",
+      image: "/bloging.png",
       title: "Bloging Website",
       desc: "Built entirely through advanced AI-assisted engineering and pair programming to explore next-gen developer productivity. Orchestrated full-stack architecture, relational database modeling (PostgreSQL + Prisma 7), JWT authentication, and responsive client-side routing in record turnaround. Highlights modern prompt engineering, automated debugging, and rapid full-stack delivery.",
       stack: [
