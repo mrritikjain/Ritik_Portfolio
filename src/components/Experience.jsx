@@ -3,27 +3,26 @@ import { useState } from "react";
 const Experience = () => {
   const [Experience] = useState([
     {
-      company: "Freelance",
-      role: "Freelance Web Developer",
-      duration: "June 2026 - Present",
+      company: "Freelance Web Developer",
+      role: "Self-Employed",
+      duration: "May 2026 - Present",
       description: [
-        "Engineered custom full-stack MERN (MongoDB, Express, React, Node.js) applications tailored to client business requirements.",
-        "Created responsive, high-fidelity frontend user interfaces with Tailwind CSS and modular React hooks, increasing user interaction by 25%.",
-        "Developed and customized premium WordPress platforms and WooCommerce e-commerce stores with custom REST API integrations.",
-        "Consulted directly with clients to translate designs (Figma/Adobe XD) into clean-code, search-engine-optimized web products."
+        "Delivered 4–5 B2B client projects, handling frontend development, responsive design, deployment, and support.",
+        "Developed multi-page React.js websites using reusable components and custom Hooks, including the Tanishka Minerals & Chemicals website.",
+        "Built and customized WordPress and Shopify websites, including business websites, e-commerce stores, and booking/enquiry flows.",
+        "Migrated 2–3 Laravel websites to Hostinger, managing file transfers, database migration, server configuration, and deployment.",
       ],
     },
     {
-      company: "Edge Forex",
-      role: "Web Developer",
+      company: "Edge Forex Pvt. Ltd.",
+      role: "Frontend Developer",
       duration: "Sept 2023 - April 2026",
       description: [
-        "Developed and maintained WordPress-based websites for a fintech/market-data platform serving 50,000+ monthly users.",
-        "Improved site performance — reduced LCP by 35% and CLS by 40% via lazy loading, script deferring, and asset compression.",
-        "Built custom JavaScript/HTML/CSS widgets to fetch and display real-time market data via third-party APIs.",
-        "Designed SEO-optimized, conversion-focused landing pages, improving organic search ranking.",
-        "Conducted Lighthouse and Chrome DevTools audits to resolve Core Web Vitals issues.",
-        "Managed Apache/HTTP servers for hosting and staging environments to ensure maximum uptime and secure configurations."
+        "Developed and maintained responsive web interfaces for a fintech platform serving 50,000+ monthly users.",
+        "Built reusable React.js components and responsive pages for the Nuvogen company website.",
+        "Improved Core Web Vitals, achieving 35% better LCP and 40% better CLS through lazy loading, script deferring, and asset optimization",
+        "Integrated third-party REST APIs using JavaScript to display real-time market data through custom widgets.",
+        "Managed website deployments and hosting environments using Apache and Cloudways, while developing SEO-focused landing pages.",
       ],
     },
     {
@@ -32,7 +31,7 @@ const Experience = () => {
       duration: "Jan 2021 - Dec 2022",
       description: [
         "Built responsive web pages using HTML5, CSS3, and JavaScript for multiple client projects.",
-        "Customized UI components across 10+ web products, improving cross-browser compatibility."
+        "Customized UI components across 10+ web products, improving cross-browser compatibility.",
       ],
     },
   ]);
